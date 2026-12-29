@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Personal portfolio of a creative web developer. Explore projects, skills and get in touch.">
+    <meta name="au-thor" content="Munish">
+    <meta name="theme-color" content="#070b18">
+
+    <meta property="og:title" content="Munish | Creative Developer">
+    <meta property="og:description" content="Explore my work, skills and creative projects.">
+    <meta property="og:type" content="website">
+
+    <title>Munish | Creative Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="#home" class="logo">
+                M<span>.</span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">Let's Talk ↗</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero container" id="home">
+
+            <div class="hero-content reveal">
+
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    Exploring creative web development
+                </div>
+
+                <p class="eyebrow">HELLO, WORLD. I'M</p>
+
+                <h1>
+                    Munish<span class="gradient-text">.</span>
+                    <br>
+                    <span class="hero-subtitle">Creative Developer</span>
+                </h1>
+
+                <p class="hero-description">
+                    I create modern, beautiful and interactive digital
+                    experiences using web technologies.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="button button-primary">
+                        Explore My Work ↗
+                    </a>
+
+                    <a href="#about" class="button button-secondary">
+                        About Me
+                    </a>
+                </div>
+
+                <div class="hero-meta">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="orbital orbital-one"></div>
+                <div class="orbital orbital-two"></div>
+
+                <div class="hero-card glass-card">
+                    <div class="code-header">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div class="code-content">
+                        <p><span class="code-purple">const</span> developer = {</p>
+                        <p>&nbsp;&nbsp;name: <span class="code-green">"Munish"</span>,</p>
+                        <p>&nbsp;&nbsp;creative: <span class="code-orange">true</span>,</p>
+                        <p>&nbsp;&nbsp;skills: [</p>
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">"HTML"</span>,</p>
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">"CSS"</span>,</p>
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">"JavaScript"</span></p>
+                        <p>&nbsp;&nbsp;]</p>
+                        <p>};</p>
+                    </div>
+                </div>
+
+                <div class="floating-tag tag-one">✦ Creativity</div>
+                <div class="floating-tag tag-two">⌘ Development</div>
+            </div>
+
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section container" id="about">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About <span class="gradient-text">Me.</span></h2>
+            </div>
+
+            <div class="about-card glass-card reveal">
+                <div class="about-icon">✦</div>
+
+                <div>
+                    <h3>Turning ideas into digital experiences.</h3>
+
+                    <p>
+                        I'm a beginner web developer passionate about
+                        technology, design and building websites.
+                        I enjoy learning new skills and turning
+                        creative ideas into real projects.
+                    </p>
+
+                    <p>
+                        My current focus is improving my HTML, CSS
+                        and JavaScript skills while creating
+                        useful and attractive websites.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section container" id="skills">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">WHAT I WORK WITH</p>
+                <h2>My <span class="gradient-text">Skills.</span></h2>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card glass-card reveal">
+                    <div class="skill-icon">🌐</div>
+                    <h3>HTML5</h3>
+                    <p>Building structured and accessible web pages.</p>
+                </article>
+
+                <article class="skill-card glass-card reveal">
+                    <div class="skill-icon">🎨</div>
+                    <h3>CSS3</h3>
+                    <p>Creating responsive layouts and modern designs.</p>
+                </article>
+
+                <article class="skill-card glass-card reveal">
+                    <div class="skill-icon">⚡</div>
+                    <h3>JavaScript</h3>
+                    <p>Adding interactions and dynamic functionality.</p>
+                </article>
+
+                <article class="skill-card glass-card reveal">
+                    <div class="skill-icon">🖥️</div>
+                    <h3>Responsive Design</h3>
+                    <p>Making websites work across different screens.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section container" id="projects">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">SELECTED WORK</p>
+                <h2>Featured <span class="gradient-text">Projects.</span></h2>
+                <p>Some projects I'm building and learning from.</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card glass-card reveal">
+                    <div class="project-preview preview-one">
+                        <span>01</span>
+                        <div class="preview-symbol">✦</div>
+                    </div>
+
+                    <div class="project-info">
+
+<span class="project-status status-progress">IN PROGRESS</span>
+
+                    <p class="project-category">WEB DEVELOPMENT</p>
+                        <h3>Personal Portfolio</h3>
+                        <p>A modern personal website showcasing my work and skills.</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card glass-card reveal">
+                    <div class="project-preview preview-two">
+                        <span>02</span>
+                        <div class="preview-symbol">⌘</div>
+                    </div>
+
+                    <div class="project-info">
+     <span class="project-status status-planned">PLANNED</span>
+                        <p class="project-category">TECHNOLOGY</p>
+                        <h3>Tech Blog</h3>
+                        <p>A learning project focused on technology and useful tools.</p>
+                        <div class="project-tags">
+                            <span>Blogging</span>
+                            <span>Research</span>
+                            <span>SEO</span>
+                        </div>
+                    </div> </article>
+
+                <article class="project-card glass-card reveal">
+                    <div class="project-preview preview-three">
+                        <span>03</span>
+                        <div class="preview-symbol">◎</div>
+                    </div>
+
+                    <div class="project-info">
+    <span class="project-status status-experimental">EXPERIMENTAL</span>
+                        <p class="project-category">UI DESIGN</p>
+                        <h3>Glass UI Concept</h3>
+                        <p>An experimental interface exploring glass effects and animations.</p>
+                        <div class="project-tags">
+                            <span>UI</span>
+                            <span>CSS</span>
+                            <span>Design</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section container" id="contact">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">HAVE AN IDEA?</p>
+                <h2>Let's <span class="gradient-text">Connect.</span></h2>
+                <p>Send me a message using the form below.</p>
+            </div>
+
+           <form class="contact-form glass-card reveal"
+      id="contactForm"
+      action="https://formspree.io/f/xgaydagp"
+      method="POST">
+
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your name"
+                           maxlength="80" autocomplete="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your email"
+                           maxlength="254" autocomplete="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message"
+                              rows="5" maxlength="2000"
+                              placeholder="Write your message..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="button button-primary">
+                    Send Message ↗
+                </button>
+
+                <p id="formStatus" role="status" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">M<span>.</span></a>
+
+            <p>Designed and built with curiosity.</p>
+
+            <p>© <span id="currentYear"></span> Munish. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top"
+            aria-label="Back to top">↑</button>
+
+</body>
+</html>
