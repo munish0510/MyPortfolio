@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://munish0510.github.io/MyPortfolio/sitemap.xml
